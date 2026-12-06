@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Élysée Run — La course parodique vers 2027 (100 % gratuit & sans tracking)</title>
+  <meta name="description" content="Élysée Run : jeu d'arcade satirique et parodique 100 % gratuit sur la course vers l'Élysée 2027. Zéro publicité, zéro analytics, zéro collecte de données.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="tricolore-bar" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="Icône Élysée Run">
+        <span>ÉLYSÉE RUN</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#le-jeu">Le jeu</a></li>
+        <li><a href="#costumes">Vestiaire</a></li>
+        <li><a href="#parodie">Parodie &amp; IA</a></li>
+        <li><a href="privacy.html">Données &amp; Vie privée</a></li>
+        <li><a href="#support">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-row">
+            <span class="pill pill-free">✓ 100 % Gratuit</span>
+            <span class="pill pill-privacy">🔒 0 Analytics • 0 Pub</span>
+            <span class="pill pill-satire">🎭 Parodie 2027</span>
+          </div>
+          <h1>En route vers l'Élysée… en courant !</h1>
+          <p class="hero-lead">
+            <strong>Élysée Run</strong> est un jeu de course arcade parodique et bon enfant imaginé
+            pour le simple plaisir de rire autour de la campagne présidentielle 2027, dans le respect
+            de tous les candidats. Slalomez sur les Champs-Élysées, esquivez les obstacles et
+            débloquez des costumes loufoques — <strong>100 % gratuitement et sans aucune collecte de données</strong>.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#costumes">🎭 Découvrir les costumes</a>
+            <a class="btn btn-secondary" href="privacy.html">🔒 Données &amp; Vie privée</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img class="hero-icon" src="assets/icon.png" alt="Illustration du jeu Élysée Run">
+          <p class="hero-caption">
+            <strong>Arcade 3D Cartoon</strong> • iOS (iPhone &amp; iPad)<br>
+            Classements &amp; réalisations Game Center • Sauvegarde iCloud
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Points forts -->
+    <section id="le-jeu" class="section">
+      <div class="container">
+        <h2 class="section-title">Un sprint républicain 100 % bonne humeur</h2>
+        <p class="section-sub">
+          Glissez à gauche ou à droite, sautez par-dessus les barrages, glissez sous les banderoles
+          et déclenchez des bonus décalés jusqu'au Palais de l'Élysée !
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>🏃 18 Candidats caricaturés</h3>
+            <p>
+              Choisissez votre coureur parmi 18 caricatures 3D style bande dessinée inspirées de la
+              vie politique française, avec leurs répliques humoristiques dédiées.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>⚡ Bonus 49.3 &amp; Concorde</h3>
+            <p>
+              Passez en force avec le <strong>Bouclier 49.3</strong>, survolez les embouteillages en
+              <strong>Concorde</strong>, attirez les pièces avec l'<strong>Aimant</strong> et doublez votre score.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>🏆 100 % Gratuit, sans pub</h3>
+            <p>
+              Aucune publicité intrusive, aucun paiement obligatoire : tous les costumes et défis
+              se débloquent simplement en jouant et en récoltant des pièces d'or virtuelles.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vestiaire & Costumes -->
+    <section id="costumes" class="section">
+      <div class="container">
+        <h2 class="section-title">🎭 Le Vestiaire de Campagne</h2>
+        <p class="section-sub">
+          Collectionnez les pièces d'or pendant vos courses pour débloquer 9 costumes délirants
+          et valider les réalisations Game Center associées. Cliquez sur une médaille pour l'agrandir :
+        </p>
+
+        <div class="costume-grid">
+          <button class="costume-card" type="button" data-img="assets/costume_tutu.png" data-name="🩰 Tutu Étoile Rose" data-desc="Danseuse étoile de l'Élysée avec tutu trois volants et diadème doré." data-price="2 000 pièces d'or">
+            <img src="assets/costume_tutu.png" alt="Médaille costume Tutu Étoile Rose">
+            <span class="costume-name">🩰 Tutu Étoile Rose</span>
+            <span class="costume-price">2 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_dino.png" data-name="🦖 Dinosaure T-Rex" data-desc="Déguisement gonflable géant de T-Rex où l'on voit la tête du candidat !" data-price="2 000 pièces d'or">
+            <img src="assets/costume_dino.png" alt="Médaille costume Dinosaure T-Rex">
+            <span class="costume-name">🦖 Dinosaure T-Rex</span>
+            <span class="costume-price">2 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_santa.png" data-name="🎅 Père Noël" data-desc="Tournée des cadeaux et des promesses avec barbe et hotte rouge." data-price="1 000 pièces d'or">
+            <img src="assets/costume_santa.png" alt="Médaille costume Père Noël">
+            <span class="costume-name">🎅 Père Noël</span>
+            <span class="costume-price">1 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_prisoner.png" data-name="⛓️ Prisonnier" data-desc="Tenue rayée noir et blanc, matricule 2027 et boulet à la cheville." data-price="1 000 pièces d'or">
+            <img src="assets/costume_prisoner.png" alt="Médaille costume Prisonnier">
+            <span class="costume-name">⛓️ Prisonnier</span>
+            <span class="costume-price">1 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_maid.png" data-name="🧹 Femme de ménage" data-desc="Grand ménage de printemps à l'Assemblée avec tablier à dentelle." data-price="1 000 pièces d'or">
+            <img src="assets/costume_maid.png" alt="Médaille costume Femme de ménage">
+            <span class="costume-name">🧹 Femme de ménage</span>
+            <span class="costume-price">1 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_hobo.png" data-name="🧦 Clochard" data-desc="Manteau rapiécé, écharpe rouge, haut-de-forme cabossé et baluchon." data-price="1 000 pièces d'or">
+            <img src="assets/costume_hobo.png" alt="Médaille costume Clochard">
+            <span class="costume-name">🧦 Clochard</span>
+            <span class="costume-price">1 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_surfer.png" data-name="🏄 Surfeur" data-desc="T-shirt coucher de soleil, collier de fleurs, lunettes néon et planche de surf." data-price="1 000 pièces d'or">
+            <img src="assets/costume_surfer.png" alt="Médaille costume Surfeur">
+            <span class="costume-name">🏄 Surfeur</span>
+            <span class="costume-price">1 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_firefighter.png" data-name="🚒 Pompier" data-desc="Casque F1 à visière dorée, tenue d'intervention et bouteilles d'oxygène." data-price="1 000 pièces d'or">
+            <img src="assets/costume_firefighter.png" alt="Médaille costume Pompier">
+            <span class="costume-name">🚒 Pompier</span>
+            <span class="costume-price">1 000 💰</span>
+          </button>
+
+          <button class="costume-card" type="button" data-img="assets/costume_crs.png" data-name="🛡️ CRS" data-desc="Casque à visière transparente, gilet tactique et bouclier anti-émeute." data-price="1 000 pièces d'or">
+            <img src="assets/costume_crs.png" alt="Médaille costume CRS">
+            <span class="costume-name">🛡️ CRS</span>
+            <span class="costume-price">1 000 💰</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parodie & Respect + Vie Privée -->
+    <section id="parodie" class="section">
+      <div class="container grid-2">
+        <div class="callout">
+          <h2 class="section-title">🎭 Parodie, respect &amp; voix IA</h2>
+          <p>
+            <strong>Élysée Run</strong> est une œuvre satirique et parodique indépendante, créée
+            uniquement pour divertir et faire sourire dans le <strong>respect des candidats réels</strong>.
+          </p>
+          <ul class="check-list">
+            <li><span>🏛️</span><span>Aucune affiliation avec la Présidence de la République, un parti politique ou un candidat.</span></li>
+            <li><span>🎙️</span><span>Toutes les voix entendues en jeu sont des <strong>imitations générées par IA</strong> à but purement parodique (mention explicite dès le démarrage, art. 226-8 du Code pénal).</span></li>
+            <li><span>😄</span><span>Humour bon enfant, aucune prise de position partisane : tout le monde court sur un pied d'égalité !</span></li>
+          </ul>
+        </div>
+
+        <div id="vie-privee" class="callout callout-green">
+          <h2 class="section-title">🔒 Données &amp; Vie privée</h2>
+          <p>
+            Votre vie privée est respectée à 100 % : <strong>rien ne sort de l'application</strong>.
+          </p>
+          <ul class="check-list">
+            <li><span>✅</span><span><strong>Zéro analytics</strong>, zéro SDK publicitaire, zéro traceur, zéro cookie.</span></li>
+            <li><span>✅</span><span><strong>Aucune donnée personnelle collectée</strong> ni transmise à un serveur tiers.</span></li>
+            <li><span>✅</span><span>Votre progression reste en local sur votre appareil (avec synchro optionnelle via Apple Game Center &amp; iCloud gérée exclusivement par Apple).</span></li>
+          </ul>
+          <p style="margin-top: 18px;">
+            <a class="btn btn-secondary" href="privacy.html">Lire la politique complète →</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support" class="section">
+      <div class="container">
+        <div class="card">
+          <h3>🛟 Assistance &amp; Contact</h3>
+          <p>
+            Une question, un bug à signaler ou une suggestion de costume ? Ouvrez un ticket sur le
+            dépôt officiel du projet :
+            <a href="https://github.com/MacKentoch/elysee-run-website/issues" target="_blank" rel="noopener noreferrer">
+              github.com/MacKentoch/elysee-run-website/issues
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Élysée Run — Jeu satirique et parodique indépendant (100 % gratuit).</span>
+      <span>
+        <a href="privacy.html">Politique de confidentialité</a> ·
+        <a href="#support">Assistance</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Modale aperçu costume -->
+  <div id="costume-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button class="modal-close" type="button" aria-label="Fermer">✕</button>
+      <img id="modal-img" src="" alt="">
+      <h3 id="modal-title" style="margin:0 0 8px;color:var(--gold);"></h3>
+      <p id="modal-desc" style="margin:0 0 10px;color:var(--muted);"></p>
+      <p id="modal-price" style="margin:0;font-weight:800;color:var(--emerald);"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

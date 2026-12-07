@@ -199,7 +199,31 @@ h1 {
 .cta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  align-items: center;
+  gap: 16px;
+}
+
+.app-store-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 10px;
+  transition: transform 0.12s ease;
+  text-decoration: none;
+}
+
+.app-store-badge:hover {
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.app-store-badge:active {
+  transform: translateY(1px);
+}
+
+.app-store-badge img {
+  height: 52px;
+  width: auto;
+  display: block;
 }
 
 .btn {
